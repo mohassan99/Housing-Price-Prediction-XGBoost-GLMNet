@@ -1,6 +1,6 @@
-# PSL Project 1 — Ames Housing Price Prediction
+# Ames Housing Price Prediction
 
-UIUC **STAT 542 — Practical Statistical Learning** (Fall 2022, Prof. Feng Liang) team project. Predicts log-transformed `Sale_Price` on the Ames, Iowa housing dataset across 10 stratified train/test splits, scored by RMSLE.
+Predicts log-transformed `Sale_Price` on the Ames, Iowa housing dataset across 10 stratified train/test splits, scored by RMSLE.
 
 ## Team
 
