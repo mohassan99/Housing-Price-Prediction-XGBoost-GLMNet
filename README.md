@@ -4,11 +4,7 @@ Predicts log-transformed `Sale_Price` on the Ames, Iowa housing dataset across 1
 
 ## Team
 
-| Name | NetID | GitHub |
-|---|---|---|
-| Mohammad Hassanpour | `mh57` | [@mohassan99](https://github.com/mohassan99) |
-| Jason Young | `jasony6` | — |
-| Unnati Narang | `unnati` | — |
+Mohammad Hassanpour ([@mohassan99](https://github.com/mohassan99)), Jason Young, Unnati Narang
 
 ## Approach
 
@@ -31,7 +27,7 @@ The target is `log(Sale_Price)`; predictions are exponentiated back to dollars b
 - **`mymain.R`** — main pipeline. Loads `train.csv` / `test.csv`, preprocesses, fits both models, writes predictions to `mysubmission1.txt` (GLMNet) and `mysubmission2.txt` (XGB).
 - **`csv_gen.R`** — builds one train/test split from `Ames_data.csv` and `project1_testIDs.dat` (10-column matrix of held-out row indices).
 - **`benchmark.R`** — computes RMSLE between predictions and `test_y.csv`.
-- **`TEAM_REPORT.md`** — full team report transcribed from the team Drive PDF.
+- **`TEAM_REPORT.md`** — team report with methodology and per-split results.
 
 ## Reproduction
 
@@ -50,8 +46,8 @@ Requires `glmnet`, `xgboost`, `fastDummies`.
 
 ## Results
 
-Average RMSLE ~0.125 (GLMNet) / ~0.126 (XGB) across the 10 splits. See `TEAM_REPORT.md` for per-split numbers.
+Average RMSLE 0.132 (GLMNet) / 0.126 (XGB) across the 10 splits. See `TEAM_REPORT.md` for per-split numbers.
 
 ## Data and reports
 
-`Ames_data.csv`, `project1_testIDs.dat`, and the rendered team report PDF/DOCX are not committed to this repo (data is course-provided; binary reports tend to bloat git history). To reproduce, copy them from the team Drive folder into the repo root before running.
+`Ames_data.csv` and `project1_testIDs.dat` are not included in this repo. To reproduce, place them in the repo root before running.

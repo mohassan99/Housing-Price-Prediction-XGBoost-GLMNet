@@ -1,12 +1,6 @@
 # Project 1: Predict the Housing Prices in Ames
 
-**Fall 2022 — STAT 542 — Team Report**
-
-| Name | NetID |
-|---|---|
-| Mohammad Hassanpour | mh57 |
-| Jason Young | jasony6 |
-| Unnati Narang | unnati |
+**Team report, Fall 2022:** Mohammad Hassanpour, Jason Young, Unnati Narang
 
 ---
 
@@ -74,4 +68,4 @@ System: Seed = 1234.
 
 ---
 
-*Original report file: `Project1Report.pdf` / `Project1Report.docx` in the team Drive. Methodology section transcribed here for portability; original binary PDF/DOCX may also be present in the repo as `Project1Report.pdf` / `.docx` once added locally.*
+*Average RMSE on log price across the 10 splits: 0.132 (GLMNet), 0.126 (XGB).*
