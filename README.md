@@ -1,6 +1,6 @@
 # XGBoost GLMNet Housing Price Prediction
 
-Predicts log-transformed `Sale_Price` on the Ames, Iowa housing dataset across 10 stratified train/test splits, scored by RMSLE.
+Predicts log-transformed `Sale_Price` on the Ames, Iowa housing dataset across 10 fixed train/test splits (held-out row indices supplied in `project1_testIDs.dat`), scored by RMSLE.
 
 ## Team
 
