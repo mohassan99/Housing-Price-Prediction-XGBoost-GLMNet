@@ -21,9 +21,9 @@ These features had fewer levels in the training data set than in the testing dat
 
 ### All-zero columns added for missing test levels
 
-We added all-zero-valued columns for those levels of the following categorical features that were **not in the test data** for `MS_Zoning`:
+We added all-zero-valued columns for those levels of the following categorical features that were **not in the test data**:
 
-- `Utilities`, `Lot_Config`, `Condition_1`, `Roof_Matl`, `Heating`, `Heating_QC`, `Electrical`, `Functional`, `Pool_QC`
+- `MS_Zoning`, `Utilities`, `Lot_Config`, `Condition_1`, `Roof_Matl`, `Heating`, `Heating_QC`, `Electrical`, `Functional`, `Pool_QC`
 
 ### Features removed for GLMNet
 
